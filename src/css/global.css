@@ -78,6 +78,10 @@ body {
   transition: background-color var(--transition-fast), transform var(--transition-fast);
 }
 
+.btn:hover{
+  transform: translateY(-0.2rem);
+}
+
 .btn--primary {
   background-color: var(--color-primary);
   color: var(--color-text-main);
@@ -88,6 +92,16 @@ body {
 }
 
 /* Ivo vai Inserir codigo dos btns bem aqui */
+.btn--outline{
+  background-color: transparent;
+  border: 0.1rem solid var(--color-primary);
+  color: var(--color-primary);
+}
+
+.btn--outline:hover {
+  background-color: var(--color-primary);
+  color: var(--color-text main);
+}
 
 /* HERO SECTION - apresentação da marca */
 .hero {
@@ -117,7 +131,7 @@ body {
 
 .hero__description {
   color: var(--color-text-muted);
-  font-size: 1.rem;
+  font-size: 1.8rem;
   margin-bottom: 3.2rem;
 }
 
@@ -127,4 +141,13 @@ body {
   object-fit: cover;
   width: 100%;
   height: 40rem;
+}
+
+/* CABEÇALHOS PADRONIZADOS DAS SEÇÕES */
+
+/* CABEÇALHOS PADRONIZADOS DAS SEÇÕES */
+.section-header {
+  text-align: center;
+  max-width: 70rem;
+  margin: 0 auto 4rem auto;
 }
